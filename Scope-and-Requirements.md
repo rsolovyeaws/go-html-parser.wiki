@@ -1,6 +1,3 @@
-
-### **Scope and Requirements**
-
 1. **HTML Parsing Goals:**
    - Handle malformed HTML gracefully.
    - Support HTML5 quirks (e.g., implicit tags like `<tbody>`).
